@@ -64,7 +64,7 @@
     "cross-env": "^10.0.0",
     "eslint": "^8.35.0",
     "eslint-plugin-react": "^7.32.2",
-    "http-proxy-middleware": "^3.0.5",
+    "http-proxy-middleware": "^3.0.7",
     "identity-obj-proxy": "^3.0.0",
     "kill-port": "^2.0.1",
     "node-fetch": "^3.3.2",
